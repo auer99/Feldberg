@@ -1,4 +1,4 @@
-const CACHE="feldberg-v2.1-flat-20270101";
+const CACHE="feldberg-v2.3-flat-20270101";
 const CORE=["./", "./index.html", "./style.css", "./app.js", "./data.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./feldberg-main.mp3", "./band-09-soundtrack.mp3", "./band-09-cover.webp", "./band-08-soundtrack.mp3", "./band-08-cover.webp", "./band-02-ebook.epub", "./band-02-soundtrack.mp3", "./band-02-cover.webp", "./band-03-soundtrack.mp3", "./band-03-cover.webp", "./band-07-soundtrack.mp3", "./band-07-cover.webp", "./band-04-ebook.epub", "./band-04-soundtrack.mp3", "./band-04-cover.webp", "./band-01-ebook.epub", "./band-01-soundtrack.mp3", "./band-01-cover.webp", "./band-05-soundtrack.mp3", "./band-05-cover.webp", "./band-06-soundtrack.mp3", "./band-06-cover.webp"];
 
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
