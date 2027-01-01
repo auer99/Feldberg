@@ -13,7 +13,7 @@ Wichtig: Datei-URLs (file://) erlauben nicht in jedem Browser dauerhaften Indexe
 Die GitHub-Actions-Workflowdatei `.github/workflows/static.yml` stellt die App aus dem aktuellen Paket unter `.github/` zusammen und veröffentlicht sie auf GitHub Pages. Verwende diesen Workflow als Deployment-Quelle; der separate Jekyll-Workflow ist nicht erforderlich. Prüfe vor öffentlicher Freigabe, ob Texte, Musik und Medien für das Zielpublikum freigegeben werden sollen. Die privaten Drive-Berechtigungen wurden nicht geändert. GitHub Pages allein gewährt keinen Zugriff auf Drive-Dateien. Der Spoilerschutz ist eine Anzeigefunktion, keine Verschlüsselung oder Zugangskontrolle.
 
 ## Medien offline
-1. Medium in der App wählen. Die Drive-Links öffnen die originale Datei; bei Berechtigung dort herunterladen. Google kann bei großen Dateien eine Download-Bestätigung anzeigen.
+1. Bei den verfügbaren Hörbüchern auf der Buchseite oder unter Medien „Streamen“ wählen. Die Google-Drive-Vorschau spielt die Datei im Browser, ohne sie in der App zu speichern. Zum Offlinehören die Drive-Datei herunterladen; Google kann bei großen Dateien eine Download-Bestätigung anzeigen.
 2. Zur App zurückkehren und „Datei lokal importieren“ wählen. Datei auswählen. Die App kopiert sie in IndexedDB (Browser-Speicher) und bietet einen Audio-Player.
 3. Unter Offline oder direkt in der Medienkarte „Lokale Kopie löschen“ wählen. Nur die importierte App-Kopie wird entfernt, nicht Drive, der separate Download-Ordner oder unveränderliche Dateien im USB-Paket.
 4. Bei Speicherplatzmangel in einzelne kleinere Hörbuchdateien aufteilen und später ins Medienregister aufnehmen. Die aktuellen drei Hörbücher sind Gesamtaufnahmen, noch nicht nach Kapiteln geteilt.
