@@ -33,11 +33,14 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Assemble app for Pages
+        run: |
+          mkdir -p _site
+          cp .github/index.html .github/app.js .github/data.js .github/manifest.webmanifest .github/icon-192.png .github/icon-512.png style.css sw.js .github/band-* .github/feldberg-main.mp3 podcast-01.mp3 podcast-02.mp3 _site/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: '_site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
